@@ -1,0 +1,192 @@
+/**
+ * Earthwide Translations Ltd — Admin Dashboard Tokens
+ * src/styles/DashboardTheme.css
+ *
+ * Premium SaaS-grade dashboard tokens, built on top of brand Theme.css.
+ * Teal stays the dominant brand color (hero, primary CTAs, nav active
+ * state). Four supporting hues — violet, amber, coral, sky — exist only
+ * to color-code metric categories so the dashboard reads as alive and
+ * legible at a glance, not as a rebrand. Status semantics (success,
+ * warning, danger) are separate from category color and never mixed.
+ *
+ * Import order in src/index.css:
+ *   @import './styles/Theme.css';
+ *   @import './styles/DashboardTheme.css';
+ */
+
+@theme {
+
+  /* ─────────────────────────────────────────
+     CATEGORY ACCENTS — metric/icon color-coding
+     only. Not status, not brand replacement.
+  ───────────────────────────────────────── */
+
+  --color-dashboard-violet:        #7c5cff;
+  --color-dashboard-violet-bg:     #f1edff;
+  --color-dashboard-violet-border: #d9ceff;
+
+  --color-dashboard-amber:         #d97706;
+  --color-dashboard-amber-bg:      #fef3e2;
+  --color-dashboard-amber-border:  #fcdca0;
+
+  --color-dashboard-coral:         #e4572e;
+  --color-dashboard-coral-bg:      #fdece5;
+  --color-dashboard-coral-border:  #f8c5af;
+
+  --color-dashboard-sky:           #2563eb;
+  --color-dashboard-sky-bg:        #e9f0fe;
+  --color-dashboard-sky-border:    #c0d6fb;
+
+  /* ─────────────────────────────────────────
+     SEMANTIC STATUS — separate from category
+  ───────────────────────────────────────── */
+
+  --color-dashboard-danger:         #c0362c;
+  --color-dashboard-danger-bg:      #fdeceb;
+  --color-dashboard-danger-border:  #f6c4bf;
+
+  --color-dashboard-success:        var(--color-teal-700);
+  --color-dashboard-success-bg:     var(--color-teal-50);
+  --color-dashboard-success-border: var(--color-teal-200);
+
+  --color-dashboard-warning:        var(--color-dashboard-amber);
+  --color-dashboard-warning-bg:     var(--color-dashboard-amber-bg);
+  --color-dashboard-warning-border: var(--color-dashboard-amber-border);
+
+  /* ─────────────────────────────────────────
+     SURFACE
+  ───────────────────────────────────────── */
+
+  --color-dashboard-bg:            #ffffff;
+  --color-dashboard-bg-sunken:     var(--color-slate-50);
+  --color-dashboard-bg-hover:      var(--color-slate-50);
+  --color-dashboard-bg-canvas:     #f6f8f9;
+  --color-dashboard-border:        var(--color-slate-200);
+  --color-dashboard-border-soft:   var(--color-slate-100);
+
+  /* Hero banner — deep brand gradient, the one bold surface on the page */
+  --gradient-dashboard-hero: linear-gradient(135deg, var(--color-teal-700) 0%, var(--color-teal-500) 55%, var(--color-mint-500) 100%);
+
+  /* ─────────────────────────────────────────
+     TEXT
+  ───────────────────────────────────────── */
+
+  --color-dashboard-text-primary:   var(--color-slate-900);
+  --color-dashboard-text-secondary: var(--color-slate-700);
+  --color-dashboard-text-muted:     var(--color-slate-500);
+  --color-dashboard-text-faint:     var(--color-slate-400);
+  --color-dashboard-text-inverse:   #ffffff;
+  --color-dashboard-text-inverse-muted: rgba(255, 255, 255, 0.72);
+
+  /* ─────────────────────────────────────────
+     BRAND
+  ───────────────────────────────────────── */
+
+  --color-dashboard-accent:        var(--color-teal-500);
+  --color-dashboard-accent-hover:  var(--color-teal-600);
+  --color-dashboard-accent-light:  var(--color-teal-50);
+  --color-dashboard-accent-soft:   var(--color-teal-100);
+  --color-dashboard-accent-border: var(--color-teal-300);
+  --color-dashboard-accent-strong: var(--color-teal-700);
+
+  /* ─────────────────────────────────────────
+     TYPOGRAPHY
+  ───────────────────────────────────────── */
+
+  --font-dashboard-heading: var(--font-family-heading);
+  --font-dashboard-body:    var(--font-family-body);
+  --font-dashboard-mono:    var(--font-family-mono);
+
+  /* ─────────────────────────────────────────
+     LAYOUT
+  ───────────────────────────────────────── */
+
+  --radius-dashboard-sm: var(--radius-sm);
+  --radius-dashboard-md: var(--radius-md);
+  --radius-dashboard-lg: var(--radius-lg);
+  --radius-dashboard-xl: var(--radius-xl);
+
+  --dashboard-sidebar-width:      260px;
+  --dashboard-sidebar-width-sm:   72px;
+  --dashboard-topbar-height:      64px;
+  --dashboard-content-max-width:  1180px;
+  --dashboard-content-padding:    2rem;
+
+  /* ─────────────────────────────────────────
+     SHADOWS — premium cards need real elevation
+  ───────────────────────────────────────── */
+
+  --shadow-dashboard-card:     0 1px 2px rgba(16, 28, 31, 0.04), 0 4px 16px rgba(16, 28, 31, 0.06);
+  --shadow-dashboard-card-hover: 0 4px 8px rgba(16, 28, 31, 0.06), 0 12px 28px rgba(16, 28, 31, 0.10);
+  --shadow-dashboard-hero:     0 12px 40px rgba(15, 52, 56, 0.28);
+
+  /* ─────────────────────────────────────────
+     MOTION
+  ───────────────────────────────────────── */
+
+  --transition-dashboard-fast: var(--transition-fast);
+  --transition-dashboard-base: var(--transition-base);
+}
+
+/* ─────────────────────────────────────────
+   DASHBOARD COMPONENT UTILITIES
+───────────────────────────────────────── */
+@layer components {
+
+  .dashboard-container {
+    width: 100%;
+    max-width: var(--dashboard-content-max-width);
+    margin-inline: auto;
+  }
+
+  .dashboard-card {
+    background: var(--color-dashboard-bg);
+    border: 1px solid var(--color-dashboard-border);
+    border-radius: var(--radius-dashboard-xl);
+    box-shadow: var(--shadow-dashboard-card);
+    transition: box-shadow var(--transition-dashboard-base), transform var(--transition-dashboard-base);
+  }
+
+  .dashboard-card-hover:hover {
+    box-shadow: var(--shadow-dashboard-card-hover);
+    transform: translateY(-2px);
+  }
+
+  .dashboard-rule {
+    border-top: 1px solid var(--color-dashboard-border);
+  }
+
+  .dashboard-badge-danger {
+    color: var(--color-dashboard-danger);
+    background: var(--color-dashboard-danger-bg);
+    border: 1px solid var(--color-dashboard-danger-border);
+  }
+
+  .dashboard-badge-success {
+    color: var(--color-dashboard-success);
+    background: var(--color-dashboard-success-bg);
+    border: 1px solid var(--color-dashboard-success-border);
+  }
+
+  .dashboard-badge-warning {
+    color: var(--color-dashboard-warning);
+    background: var(--color-dashboard-warning-bg);
+    border: 1px solid var(--color-dashboard-warning-border);
+  }
+
+  .dashboard-hero {
+    background: var(--gradient-dashboard-hero);
+    border-radius: var(--radius-dashboard-xl);
+    box-shadow: var(--shadow-dashboard-hero);
+    color: var(--color-dashboard-text-inverse);
+  }
+
+  .dashboard-link-accent {
+    color: var(--color-dashboard-accent);
+    transition: color var(--transition-dashboard-fast);
+  }
+
+  .dashboard-link-accent:hover {
+    color: var(--color-dashboard-accent-hover);
+  }
+}

@@ -1,0 +1,384 @@
+/**
+ * Earthwide Translations Ltd — Design System
+ * src/styles/Theme.css
+ *
+ * Import this in src/index.css:
+ *   @import './styles/Theme.css';
+ *
+ * Tailwind v4 custom theme tokens are declared via @theme inside a @layer:
+ * https://tailwindcss.com/docs/theme
+ */
+
+@import "tailwindcss";
+
+@theme {
+
+  /* ─────────────────────────────────────────
+     COLORS
+  ───────────────────────────────────────── */
+
+  /* Brand teal — pulled from logo globe, heading text, CTA button */
+  --color-teal-50:    #f0fafa;
+  --color-teal-100:   #d9f2f2;
+  --color-teal-200:   #b3e5e6;
+  --color-teal-300:   #7dd0d2;
+  --color-teal-400:   #45b8bc;
+  --color-teal-500:   #2a9fa4;   /* ← primary brand teal */
+  --color-teal-600:   #217f85;
+  --color-teal-700:   #1a6168;
+  --color-teal-800:   #154d53;
+  --color-teal-900:   #0f3438;
+
+  /* Accent mint — used on hero headline "Earthwide Translations" overlay text */
+  --color-mint-400:   #4ecdc4;
+  --color-mint-500:   #2ebdb4;
+
+  /* Neutrals */
+  --color-slate-50:   #f8fafb;
+  --color-slate-100:  #f1f4f5;
+  --color-slate-200:  #e4eaec;
+  --color-slate-300:  #cdd7db;
+  --color-slate-400:  #9ab0b5;
+  --color-slate-500:  #6b8a90;
+  --color-slate-600:  #4a6970;
+  --color-slate-700:  #344e54;
+  --color-slate-800:  #1e3338;
+  --color-slate-900:  #101c1f;
+
+  /* Semantic tokens */
+  --color-brand:          var(--color-teal-500);
+  --color-brand-dark:     var(--color-teal-700);
+  --color-brand-light:    var(--color-teal-200);
+  --color-accent:         var(--color-mint-400);
+
+  --color-bg-page:        #ffffff;
+  --color-bg-subtle:      var(--color-slate-50);
+  --color-bg-nav:         #ffffff;
+  --color-bg-nav-open:    #f8fafb;
+  --color-bg-dark:        var(--color-slate-900);
+  --color-bg-footer:      var(--color-slate-900);
+
+  --color-text-heading:   var(--color-slate-900);
+  --color-text-body:      var(--color-slate-700);
+  --color-text-muted:     var(--color-slate-500);
+  --color-text-inverse:   #ffffff;
+  --color-text-brand:     var(--color-teal-500);
+  --color-text-accent:    var(--color-mint-400);
+
+  --color-border:         var(--color-slate-200);
+  --color-border-strong:  var(--color-teal-300);
+
+  /* WhatsApp CTA button (bottom sticky) */
+  --color-whatsapp:       #2a9fa4;  /* matches brand teal — site uses brand color not green */
+  --color-whatsapp-hover: var(--color-teal-600);
+
+  /* ─────────────────────────────────────────
+     TYPOGRAPHY
+  ───────────────────────────────────────── */
+
+  /* Families — Nunito for headings (rounded, friendly, global feel)
+                Mulish for body (clean, readable, professional)        */
+  --font-family-heading:  'Nunito', 'Trebuchet MS', sans-serif;
+  --font-family-body:     'Mulish', 'Georgia', serif;
+  --font-family-mono:     'JetBrains Mono', monospace;
+
+  /* Tailwind font-family utilities */
+  --font-sans:    var(--font-family-body);
+  --font-display: var(--font-family-heading);
+  --font-mono:    var(--font-family-mono);
+
+  /* Scale */
+  --font-size-2xs:  0.625rem;   /* 10px */
+  --font-size-xs:   0.75rem;    /* 12px */
+  --font-size-sm:   0.875rem;   /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-md:   1.125rem;   /* 18px */
+  --font-size-lg:   1.25rem;    /* 20px */
+  --font-size-xl:   1.5rem;     /* 24px */
+  --font-size-2xl:  1.875rem;   /* 30px */
+  --font-size-3xl:  2.25rem;    /* 36px */
+  --font-size-4xl:  3rem;       /* 48px */
+  --font-size-5xl:  3.75rem;    /* 60px */
+
+  /* Weights */
+  --font-weight-regular:   400;
+  --font-weight-medium:    500;
+  --font-weight-semibold:  600;
+  --font-weight-bold:      700;
+  --font-weight-extrabold: 800;
+
+  /* Line heights */
+  --line-height-none:    1;
+  --line-height-tight:   1.2;
+  --line-height-snug:    1.375;
+  --line-height-normal:  1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Letter spacing */
+  --letter-spacing-tighter: -0.03em;
+  --letter-spacing-tight:   -0.01em;
+  --letter-spacing-normal:   0em;
+  --letter-spacing-wide:     0.06em;
+  --letter-spacing-wider:    0.12em;   /* nav items: HOME SERVICES etc. */
+  --letter-spacing-widest:   0.18em;
+
+  /* ─────────────────────────────────────────
+     SPACING
+  ───────────────────────────────────────── */
+
+  --spacing-px:   1px;
+  --spacing-0-5:  0.125rem;
+  --spacing-1:    0.25rem;
+  --spacing-2:    0.5rem;
+  --spacing-3:    0.75rem;
+  --spacing-4:    1rem;
+  --spacing-5:    1.25rem;
+  --spacing-6:    1.5rem;
+  --spacing-7:    1.75rem;
+  --spacing-8:    2rem;
+  --spacing-10:   2.5rem;
+  --spacing-12:   3rem;
+  --spacing-14:   3.5rem;
+  --spacing-16:   4rem;
+  --spacing-20:   5rem;
+  --spacing-24:   6rem;
+  --spacing-28:   7rem;
+  --spacing-32:   8rem;
+  --spacing-40:   10rem;
+  --spacing-48:   12rem;
+  --spacing-64:   16rem;
+
+  /* ─────────────────────────────────────────
+     LAYOUT & SIZING
+  ───────────────────────────────────────── */
+
+  --container-max-sm:     640px;
+  --container-max-md:     768px;
+  --container-max-lg:     1024px;
+  --container-max-xl:     1200px;
+  --container-max-2xl:    1400px;
+
+  /* Tailwind container */
+  --container-padding:    1.5rem;
+
+  /* Nav */
+  --nav-height:           68px;
+  --nav-height-mobile:    60px;
+  --nav-padding-x:        1.5rem;
+  --nav-item-spacing:     2rem;
+  --nav-font-size:        var(--font-size-xs);
+  --nav-font-weight:      var(--font-weight-bold);
+  --nav-letter-spacing:   var(--letter-spacing-wider);
+
+  /* Mobile drawer */
+  --drawer-width:         75vw;
+  --drawer-max-width:     320px;
+  --drawer-item-height:   52px;
+  --drawer-item-padding:  0 1.5rem;
+
+  /* Sections */
+  --section-padding-y:      4rem;
+  --section-padding-y-lg:   6rem;
+  --section-padding-x:      1.5rem;
+
+  /* Cards */
+  --card-padding:           1.5rem;
+  --card-gap:               1.5rem;
+
+  /* ─────────────────────────────────────────
+     BORDER RADIUS
+  ───────────────────────────────────────── */
+
+  --radius-none:   0px;
+  --radius-xs:     2px;
+  --radius-sm:     4px;
+  --radius-md:     8px;
+  --radius-lg:     12px;
+  --radius-xl:     16px;
+  --radius-2xl:    24px;
+  --radius-3xl:    32px;
+  --radius-full:   9999px;
+
+  /* Tailwind radius aliases */
+  --radius:        var(--radius-md);
+
+  /* ─────────────────────────────────────────
+     SHADOWS
+  ───────────────────────────────────────── */
+
+  --shadow-xs:  0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-sm:  0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-md:  0 4px 16px rgba(0, 0, 0, 0.10);
+  --shadow-lg:  0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-xl:  0 16px 48px rgba(0, 0, 0, 0.16);
+
+  --shadow-teal: 0 4px 20px rgba(42, 159, 164, 0.30);
+  --shadow-teal-lg: 0 8px 40px rgba(42, 159, 164, 0.40);
+
+  /* ─────────────────────────────────────────
+     TRANSITIONS
+  ───────────────────────────────────────── */
+
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ─────────────────────────────────────────
+     Z-INDEX
+  ───────────────────────────────────────── */
+
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:    10;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-overlay:   300;
+  --z-modal:     400;
+  --z-toast:     500;
+
+  /* ─────────────────────────────────────────
+     BUTTONS
+  ───────────────────────────────────────── */
+
+  /* Primary — teal pill */
+  --btn-primary-bg:          var(--color-teal-500);
+  --btn-primary-bg-hover:    var(--color-teal-600);
+  --btn-primary-color:       #ffffff;
+  --btn-primary-shadow:      var(--shadow-teal);
+  --btn-primary-shadow-hover:var(--shadow-teal-lg);
+
+  /* Ghost / outline */
+  --btn-ghost-bg:            transparent;
+  --btn-ghost-bg-hover:      var(--color-teal-50);
+  --btn-ghost-color:         var(--color-teal-500);
+  --btn-ghost-border:        2px solid var(--color-teal-500);
+
+  /* Shared geometry */
+  --btn-height-sm:           36px;
+  --btn-height-md:           44px;
+  --btn-height-lg:           52px;
+  --btn-padding-x-sm:        1rem;
+  --btn-padding-x-md:        1.5rem;
+  --btn-padding-x-lg:        2rem;
+  --btn-radius:              var(--radius-full);
+  --btn-font-weight:         var(--font-weight-bold);
+  --btn-letter-spacing:      var(--letter-spacing-wide);
+  --btn-font-size:           var(--font-size-sm);
+}
+
+/* ─────────────────────────────────────────
+   BASE STYLES
+───────────────────────────────────────── */
+@layer base {
+  /* Google Fonts import — add to your index.html <head> instead for perf:
+     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet"> */
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-normal);
+    color: var(--color-text-body);
+    background-color: var(--color-bg-page);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-heading);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    color: var(--color-text-heading);
+  }
+
+  a {
+    color: var(--color-text-brand);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+  }
+
+  a:hover {
+    color: var(--color-teal-700);
+  }
+}
+
+/* ─────────────────────────────────────────
+   COMPONENT UTILITIES
+───────────────────────────────────────── */
+@layer components {
+
+  .ets-container {
+    width: 100%;
+    max-width: var(--container-max-xl);
+    margin-inline: auto;
+    padding-inline: var(--nav-padding-x);
+  }
+
+  .ets-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: var(--btn-height-md);
+    padding-inline: var(--btn-padding-x-md);
+    background: var(--btn-primary-bg);
+    color: var(--btn-primary-color);
+    font-family: var(--font-family-heading);
+    font-weight: var(--btn-font-weight);
+    font-size: var(--btn-font-size);
+    letter-spacing: var(--btn-letter-spacing);
+    border-radius: var(--btn-radius);
+    border: none;
+    box-shadow: var(--btn-primary-shadow);
+    cursor: pointer;
+    transition: background var(--transition-base),
+                box-shadow var(--transition-base),
+                transform var(--transition-fast);
+  }
+
+  .ets-btn-primary:hover {
+    background: var(--btn-primary-bg-hover);
+    box-shadow: var(--btn-primary-shadow-hover);
+    transform: translateY(-1px);
+  }
+
+  .ets-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--btn-height-md);
+    padding-inline: var(--btn-padding-x-md);
+    background: var(--btn-ghost-bg);
+    color: var(--btn-ghost-color);
+    font-family: var(--font-family-heading);
+    font-weight: var(--btn-font-weight);
+    font-size: var(--btn-font-size);
+    letter-spacing: var(--btn-letter-spacing);
+    border-radius: var(--btn-radius);
+    border: var(--btn-ghost-border);
+    cursor: pointer;
+    transition: background var(--transition-base), color var(--transition-base);
+  }
+
+  .ets-btn-ghost:hover {
+    background: var(--btn-ghost-bg-hover);
+  }
+
+  .ets-section {
+    padding-block: var(--section-padding-y);
+    padding-inline: var(--section-padding-x);
+  }
+
+  .ets-section-lg {
+    padding-block: var(--section-padding-y-lg);
+  }
+}
